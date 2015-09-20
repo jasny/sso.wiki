@@ -1,4 +1,4 @@
-# Simple Single Sign-On for PHP (Ajax compatible)
+# Simple Single Sign-On
 ---
 
 Associated websites often share user information, so a visitor only has to register once and can use that username and password for all sites. A good example for this is Google. You can use you google account for GMail, Blogger, iGoogle, google code, etc. This is nice, but it would be even nicer if logging in for GMail would mean I'm also logged in for the other websites. For that you need to implement [single sign-on](http://en.wikipedia.org/wiki/Single_sign-on) (SSO).
